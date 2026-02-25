@@ -1,8 +1,9 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\PostController;
+use App\Http\Controllers\UseController;
 
-/*
 |--------------------------------------------------------------------------
 | Web Routes
 |--------------------------------------------------------------------------
@@ -47,19 +48,7 @@ Royte::get('/post/{id}', function ($id){
 Royte::get('/post/all', function(){
     return 'all';
 });*/
-Route::get('/user{id}',fuction($id));
-{
-    return 'id';
-}
 
-Route
-namespace App\Http\Controllers;
-	
-	class PostController extends Controller
-	{
-		
-	}
- 
 
 
 
