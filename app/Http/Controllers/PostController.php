@@ -1,9 +1,10 @@
 <?php
+namespace App\Http\Controllers;
 	class PostController extends Controller
 	{
-		public function show($id)
+		public function show()
 		{
-			return 'post ' . $id;
+			return view('test', ['var1' => '1', 'var2' => '2']);
 		}
 	}
 ?>

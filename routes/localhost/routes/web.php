@@ -2,16 +2,6 @@
 
 use Illuminate\Support\Facades\Route;
 
-/*
-|--------------------------------------------------------------------------
-| Web Routes
-|--------------------------------------------------------------------------
-|
-| Here is where you can register web routes for your application. These
-| routes are loaded by the RouteServiceProvider within a group which
-| contains the "web" middleware group. Now create something great!
-|
-*/
 
 
 Route::get('/', function () {
@@ -21,30 +11,30 @@ Route::get("/Vasia", function(){
 return "petya";
 });
 
-Royte::get('/post/page/{page?}', function ($page=1){
+Route::get('/post/page/{page?}', function ($page=1){
 return 'страница номер'.$page;
 });
 
-Royte::get('/posts/page/{page?}', function ($page){
+Route::get('/posts/page/{page?}', function ($page){
 return 'страница номер'.$page;
 });
 
-Royte::get('/post/{slug}/{id}', function ($slug,$id){
-    return 'пост'.$slug.''.$id
-});
-Royte::get('/post/{slug}/{id}', function ($slug, $id){
+Route::get('/post/{slug}/{id}', function ($slug,$id){
+    return 'пост'.$slug.''.$id;
+}); 
+Route::get('/post/{slug}/{id}', function ($slug, $id){
     return 'пост'.$slug.''.$id;
 })->where('slug', '[a-z0-9_-]+')->where('id', '[0-9]+');
 
-Royte::get('/post/{id}', function ($id){
+Route::get('/post/{id}', function ($id){
     return 'id';
 });
-Royte::get('/post/all', function(){
+Route::get('/post/all', function(){
     return 'all';
 });
-Royte::get('/post/{id}', function ($id){
+Route::get('/post/{id}', function ($id){
     return 'id';
 })->where('id', '[0-9]+');
-Royte::get('/post/all', function(){
+Route::get('/post/all', function(){
     return 'all';
 });

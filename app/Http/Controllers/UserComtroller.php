@@ -1,6 +1,6 @@
- <?php
+<?php
 	namespace App\Http\Controllers;
-	class UserController extends Controller
+	class UserComtroller extends Controller
 	{
 		public function show()
 		{
