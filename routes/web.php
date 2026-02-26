@@ -12,9 +12,9 @@ use App\Http\Controllers\UseController;
 | routes are loaded by the RouteServiceProvider within a group which
 | contains the "web" middleware group. Now create something great!
 |
-*/
 
-/*Route::get('/', function () {
+
+Route::get('/', function () {
     return view('welcome');
 });
 Route::get("/Vasia", function(){
@@ -47,9 +47,7 @@ Royte::get('/post/{id}', function ($id){
 })->where('id', '[0-9]+');
 Royte::get('/post/all', function(){
     return 'all';
-});*/
-
-
+});
 
 
 ?>
