@@ -47,3 +47,4 @@
 			return view('post.tri', ['var1' => '10', 'var2' => '312']);
 		}
 	}
+ВЫФВФ
